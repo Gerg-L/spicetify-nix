@@ -22,9 +22,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "4bda9c3504bfffda9ed7a33b9296cd1b56c9a66c",
-      "url": "https://github.com/Reginald-Gillespie/Spotify-AI-Band-Blocker/archive/4bda9c3504bfffda9ed7a33b9296cd1b56c9a66c.tar.gz",
-      "hash": "sha256-dAnCAWHvqr+6gua5WxmOeudAN9w1qvNve/Irvv04B/M="
+      "revision": "44d2bca83aa2db2ada58e320b3c37261a82874c5",
+      "url": "https://github.com/Reginald-Gillespie/Spotify-AI-Band-Blocker/archive/44d2bca83aa2db2ada58e320b3c37261a82874c5.tar.gz",
+      "hash": "sha256-AYayUkiGJVNHKiAlD+6dsc0gPMEenNzBzf92je4KqW4="
     },
     "aimarekinSrc": {
       "type": "Git",
@@ -129,9 +129,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "b8d3653f1b9666ce2a3843998b2688f8a755114b",
-      "url": "https://github.com/bojanraic/spicetify-extensions/archive/b8d3653f1b9666ce2a3843998b2688f8a755114b.tar.gz",
-      "hash": "sha256-w4sMx6uygsvbdh5IfwSkIDvfkIJ7M6eCfdI6r4NXuo0="
+      "revision": "5c826df5f76efc8fcb9552c8417b5578ee6d4cc9",
+      "url": "https://github.com/bojanraic/spicetify-extensions/archive/5c826df5f76efc8fcb9552c8417b5578ee6d4cc9.tar.gz",
+      "hash": "sha256-t12TrOAKfBI42v7oUOXX1RQMdHGSbZpJL3F4qNNZ6f8="
     },
     "catJamSyncedSrc": {
       "type": "Git",
@@ -337,9 +337,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "8a9cdd355aeac8895884b544de08efe2ccfc0cb4",
-      "url": "https://github.com/Kamiloo13/spicetify-extensions/archive/8a9cdd355aeac8895884b544de08efe2ccfc0cb4.tar.gz",
-      "hash": "sha256-RTac+VYTtWmywdAfdG+QsDAZ7UPxrJVYv/LlG1marTQ="
+      "revision": "56c15e004e8dd35c31bc15570332af72c2ea0c32",
+      "url": "https://github.com/Kamiloo13/spicetify-extensions/archive/56c15e004e8dd35c31bc15570332af72c2ea0c32.tar.gz",
+      "hash": "sha256-dtjRuGLyxJsiorQ/a4JlF7cOWOWfgUUgD9u0JvWZg10="
     },
     "lastfmSrc": {
       "type": "Git",
@@ -558,9 +558,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "6bbfd26bcf52dab4d402ac55a91aedb6be0f85b2",
-      "url": "https://github.com/hoeci/sort-play/archive/6bbfd26bcf52dab4d402ac55a91aedb6be0f85b2.tar.gz",
-      "hash": "sha256-Ta0HjXwbOJSR1S+UDDx7J/kw9dRE0I6vqkcqCs3lKYg="
+      "revision": "6c2cad3f42d3dd5ee950c50a4bf264cdcee16c49",
+      "url": "https://github.com/hoeci/sort-play/archive/6c2cad3f42d3dd5ee950c50a4bf264cdcee16c49.tar.gz",
+      "hash": "sha256-qkpwauRSPp55qIsDl0ajovR7WOV0D968tzDLz6unHj0="
     },
     "spicyLyricsSrc": {
       "type": "GitRelease",
@@ -573,10 +573,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "6.5.10",
-      "revision": "1c02f47cd64ed8c34bb76dd8ff00755db9d1d66f",
-      "url": "https://api.github.com/repos/Spikerko/spicy-lyrics/tarball/refs/tags/6.5.10",
-      "hash": "sha256-AtbSWgJyj8oJbUzCP5I94fQK28et/PW/uO0rMKyxB6E="
+      "version": "6.6.0",
+      "revision": "7c637a2f5fbe60d25ca282caba9d16eeb878a72c",
+      "url": "https://api.github.com/repos/Spikerko/spicy-lyrics/tarball/refs/tags/6.6.0",
+      "hash": "sha256-0WJcZvU4N6mNNTQgM7fCugwwk+FNTIS4npX/KzL8tUM="
     },
     "starRatingsSrc": {
       "type": "Git",
