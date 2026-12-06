@@ -285,9 +285,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "20a4e444b30cc804371ffd56dada43469fc589d1",
-      "url": "https://github.com/theRealPadster/spicetify-hide-podcasts/archive/20a4e444b30cc804371ffd56dada43469fc589d1.tar.gz",
-      "hash": "sha256-oLO2rwnRpcveiHLoo/Hob9iFNSiT+gDBBxMOi8s57Qw="
+      "revision": "42fef151ee4b48bdf837820478bcb560716d47a2",
+      "url": "https://github.com/theRealPadster/spicetify-hide-podcasts/archive/42fef151ee4b48bdf837820478bcb560716d47a2.tar.gz",
+      "hash": "sha256-O0lONOvxBd2LOi/DjOJCFCsKqgLeNu54eKZDaJArGwQ="
     },
     "historySidebarSrc": {
       "type": "Git",
@@ -389,9 +389,9 @@
       },
       "branch": "dist",
       "submodules": false,
-      "revision": "09242472273a85a23a2fcb5e9d2a8cc6802493cc",
-      "url": "https://github.com/theRealPadster/name-that-tune/archive/09242472273a85a23a2fcb5e9d2a8cc6802493cc.tar.gz",
-      "hash": "sha256-5aGQ7OjoTr/W571jPRGbM9lVCI6YqHAsL3Rpu85gm+E="
+      "revision": "0870a61457d3a935b2ef53783f8576c01f5cd921",
+      "url": "https://github.com/theRealPadster/name-that-tune/archive/0870a61457d3a935b2ef53783f8576c01f5cd921.tar.gz",
+      "hash": "sha256-ZkyttDeDh5aqZZfOJQAb8c3pMRMp3P75xs0WhDbONsc="
     },
     "ncsVisualizerSrc": {
       "type": "Git",
@@ -428,9 +428,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d095d83daa2cc1efd4f5d9cf7dc2687dcc204d6d",
-      "url": "https://github.com/spicetify/cli/archive/d095d83daa2cc1efd4f5d9cf7dc2687dcc204d6d.tar.gz",
-      "hash": "sha256-ggMIkoLfK+DpiK/XFAaysCOMRi9s6CIAo33KS/fNDrg="
+      "revision": "d981fc30c3ca24b9ce0f34fcdf7011715b3ccad0",
+      "url": "https://github.com/spicetify/cli/archive/d981fc30c3ca24b9ce0f34fcdf7011715b3ccad0.tar.gz",
+      "hash": "sha256-lJ3vBOsCfiM33ZLxXZTL1lJdwHhpsaScMnNblQxUJBk="
     },
     "officialThemes": {
       "type": "Git",
@@ -454,9 +454,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "af409119cfc222540aa4467d8024c4c7b6977eef",
-      "url": "https://github.com/Maskowh/spicetify-old-like-button-extension/archive/af409119cfc222540aa4467d8024c4c7b6977eef.tar.gz",
-      "hash": "sha256-9jwHRzHzYfuke5wwY98v3t4X5VdK+Sndw8DO+ML/EPw="
+      "revision": "edbb367c462992f32e1b7599cc35c8d8ba04f4e2",
+      "url": "https://github.com/Maskowh/spicetify-old-like-button-extension/archive/edbb367c462992f32e1b7599cc35c8d8ba04f4e2.tar.gz",
+      "hash": "sha256-wnjVysS8qHXA30wFhaJTaSxtkevAyx8BfSKtVWCk2DI="
     },
     "omniSrc": {
       "type": "Git",
@@ -558,9 +558,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "6c2cad3f42d3dd5ee950c50a4bf264cdcee16c49",
-      "url": "https://github.com/hoeci/sort-play/archive/6c2cad3f42d3dd5ee950c50a4bf264cdcee16c49.tar.gz",
-      "hash": "sha256-qkpwauRSPp55qIsDl0ajovR7WOV0D968tzDLz6unHj0="
+      "revision": "7f0fae70be604245440edf3c6ae37ecd011267da",
+      "url": "https://github.com/hoeci/sort-play/archive/7f0fae70be604245440edf3c6ae37ecd011267da.tar.gz",
+      "hash": "sha256-xQb/1sr718/+4B0S8M1xYbueuijhJ7sQA8aCR+3Mtfw="
     },
     "spicyLyricsSrc": {
       "type": "GitRelease",
@@ -573,10 +573,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "6.6.0",
-      "revision": "7c637a2f5fbe60d25ca282caba9d16eeb878a72c",
-      "url": "https://api.github.com/repos/Spikerko/spicy-lyrics/tarball/refs/tags/6.6.0",
-      "hash": "sha256-0WJcZvU4N6mNNTQgM7fCugwwk+FNTIS4npX/KzL8tUM="
+      "version": "6.6.10",
+      "revision": "710ce3fdce6954acb14423b613cbd900e567ecf8",
+      "url": "https://api.github.com/repos/Spikerko/spicy-lyrics/tarball/refs/tags/6.6.10",
+      "hash": "sha256-Yl8W1NNeyyylsmoGqGsuqrG7zERqNYNSOwjfvVtrYvc="
     },
     "starRatingsSrc": {
       "type": "Git",
