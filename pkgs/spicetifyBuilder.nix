@@ -27,6 +27,14 @@ lib.makeOverridable (
         nativeBuildInputs = old.nativeBuildInputs or [ ] ++ [ crudini ];
 
         postInstall = old.postInstall or "" + ''
+
+          (runHook spicetifyInstall)
+        '';
+
+        spicetifyInstall = ''
+          spicetifyDir="$(mktemp -d)"
+
+          cd "$spicetifyDir"
           export SPICETIFY_CONFIG="$PWD"
           export SPICETIFY_STATE="$PWD/state"
           mkdir -p "SPICETIFY_STATE"
