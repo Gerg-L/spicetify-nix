@@ -289,19 +289,6 @@
       "url": "https://github.com/theRealPadster/spicetify-hide-podcasts/archive/42fef151ee4b48bdf837820478bcb560716d47a2.tar.gz",
       "hash": "sha256-O0lONOvxBd2LOi/DjOJCFCsKqgLeNu54eKZDaJArGwQ="
     },
-    "historySidebarSrc": {
-      "type": "Git",
-      "repository": {
-        "type": "GitHub",
-        "owner": "Bergbok",
-        "repo": "Spicetify-Creations"
-      },
-      "branch": "dist/history-in-sidebar",
-      "submodules": false,
-      "revision": "621965fb5f8d142313eb11d95897e891907c5803",
-      "url": "https://github.com/Bergbok/Spicetify-Creations/archive/621965fb5f8d142313eb11d95897e891907c5803.tar.gz",
-      "hash": "sha256-0aWCOgxvT9QEuurVfB168Q5GWK1SJhx90vDm328oNWY="
-    },
     "historySrc": {
       "type": "Git",
       "repository": {

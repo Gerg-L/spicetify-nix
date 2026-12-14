@@ -1,4 +1,4 @@
-{ sources }:
+{ sources, fetchzip }:
 {
   ncsVisualizer = {
     name = "ncs-visualizer";
@@ -31,7 +31,10 @@
     name = "lyrics-plus";
   };
   historyInSidebar = {
-    src = sources.historySidebarSrc;
+    src = fetchzip {
+      url = "https://github.com/Bergbok/Spicetify-Creations/releases/download/history-shortcut-v1.0.0/history-shortcut.zip";
+      hash = "sha256-qxwoRkoBLMrkQP/0aEDtPhWLEpUKIgn7sr89DYFvKkI=";
+    };
     name = "History";
   };
   betterLibrary = {
