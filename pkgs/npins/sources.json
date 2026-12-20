@@ -324,9 +324,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "56c15e004e8dd35c31bc15570332af72c2ea0c32",
-      "url": "https://github.com/Kamiloo13/spicetify-extensions/archive/56c15e004e8dd35c31bc15570332af72c2ea0c32.tar.gz",
-      "hash": "sha256-dtjRuGLyxJsiorQ/a4JlF7cOWOWfgUUgD9u0JvWZg10="
+      "revision": "670c2b31d67c93b30f3c2d870092762aa7723980",
+      "url": "https://github.com/Kamiloo13/spicetify-extensions/archive/670c2b31d67c93b30f3c2d870092762aa7723980.tar.gz",
+      "hash": "sha256-jVJmnYDT5RJpD0+0Y4RmATA5xrxDcn4+9rD2A5n5v+w="
     },
     "lastfmSrc": {
       "type": "Git",
